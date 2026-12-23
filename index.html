@@ -1,0 +1,76 @@
+HTML
+
+<!doctype html>
+<html lang="ro">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Administrare Bună | Demo</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px system-ui;color:#173747;background:#f4f6f7}
+header,footer{background:#102d40;color:white;padding:24px 7%}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}
+a{color:inherit}
+section{padding:55px 7%}
+.hero{background:linear-gradient(120deg,#102d40,#28596b);color:white;min-height:420px;display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(38px,6vw,76px);max-width:900px;margin:15px 0}
+small{color:#d6b477;letter-spacing:2px}
+.cta,button{background:#d6b477;color:#102d40;padding:15px 24px;border:0;border-radius:6px;text-decoration:none;align-self:flex-start;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:28px;border-radius:12px;border-top:4px solid #d6b477}
+input,textarea{display:block;width:100%;max-width:600px;padding:14px;margin:12px 0;border:1px solid #aabac2;border-radius:5px;font:inherit}
+footer p{margin:8px 0}
+</style>
+<header>
+<strong>ADMINISTRARE BUNĂ</strong>
+<nav>
+<a href="#acasa">Acasă</a>
+<a href="#servicii">Servicii</a>
+<a href="#despre">Despre noi</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<section class="hero" id="acasa">
+<small>ADMINISTRARE PROFESIONALĂ</small>
+<h1>Grijă pentru imobilul tău. Respect pentru timpul tău.</h1>
+<p>Profesionalism, transparență și responsabilitate.</p>
+<a class="cta" href="#contact">Solicită o ofertă</a>
+</section>
+<section id="servicii">
+<h2>Serviciile noastre</h2>
+<div class="grid">
+<article class="card">
+<h3>Administrare financiară</h3>
+<p>Liste de plată, evidența cheltuielilor și raportare.</p>
+</article>
+<article class="card">
+<h3>Administrare tehnică</h3>
+<p>Monitorizarea instalațiilor și coordonarea intervențiilor.</p>
+</article>
+<article class="card">
+<h3>Management imobiliar</h3>
+<p>Organizarea activităților și comunicarea cu proprietarii.</p>
+</article>
+</div>
+</section>
+<section id="despre">
+<h2>Partenerii tăi în administrare</h2>
+<p>H &amp; A Condominium Management</p>
+<p>MLR Dynamic Solution Group</p>
+</section>
+<section id="contact">
+<h2>Solicită o ofertă</h2>
+<form onsubmit="event.preventDefault();document.getElementById('msg').textContent='Demonstrație: mesajul nu a fost transmis.'">
+<input placeholder="Nume" required>
+<input type="email" placeholder="E-mail" required>
+<textarea placeholder="Mesaj" required></textarea>
+<button>Testează formularul</button>
+<p id="msg" role="status"></p>
+</form>
+</section>
+<footer>
+<p>H &amp; A Condominium Management</p>
+<p>MLR Dynamic Solution Group</p>
+<p>2026 · Site demonstrativ, neafiliat site-ului live.</p>
+</footer>
+</html>
